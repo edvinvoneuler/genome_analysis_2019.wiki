@@ -22,25 +22,43 @@ This study uses a metagenomic approach to map the activity of bacterias who inha
 * Comparative genomics of bins
 * Ortholog gene clustering of bins
 
-## Timeplan
-1. Quality Control of reads: FastQC. Runtime estimation:~ 15 minutes (Trimming. Runtime estimation: Unknown. Only used on a test subset)
-2. Metagenome Assembly: Megahit. Runtime Estimation: ~6h
+## Timeplan, Runtime Estimation with 2 cores.
+### 1. Quality Control of reads: FastQC. Runtime estimation:~ 15 minutes 
+Fast and easy method of evaluating the quality of the reads to raise flags about problems in our raw data before we
+initialize our heavier pipelines.
 
-### Checkpoint 1 12/4: Assembly Deadline
+### 1.b Trimming: Trimmomatic Runtime estimation: Unknown. Only used on a test subset
+Trimmomatic trims bad quality reads as well as removes the Illumina adapters from the library prep.
 
-3. Binning: Metabat. Runtime Estimation: <30 minutes
+_NOTE FROM LAB MANUAL:_ Trimmomatic will perform the different filtering steps in the same order
+as specified on the command line. In this case the order of the settings
+is important!
 
-### Checkpoint 2 24/4: Binning Deadline
+### 2. Metagenome Assembly: Megahit. Runtime Estimation: ~6h
 
-4. Quality Control of Assembly and Bins: Quast. Runtime Estimation: ~45 mins
-5. Gene annotation: Prokka. Runtime Estimation:  ~ 1h
+MEGAHIT is am NGS assembler optimized for metagenomes.
 
-### Checkpoint 3 2/5: QC of Assembly/Bins and Annotation.
+_NOTE FROM LAB MANUAL_: Use “--kmin-1pass” to reduce memory usage or it will crash in
+UPPMAX
 
-6. Expression level, RNA Mapping: BWA. Runtime Estimation: ~4-6h
+### Checkpoint 1, 12/4: Assembly Deadline
 
-### Checkpoint 4 7/5: RNA Mapping Deadline.
+### 3. Binning: Metabat. Runtime Estimation: <30 minutes
 
-7. Phylogenic placement of Bins: Phylophlan. Rumtime Estimation: ~6h
+Metabat is a software that splits our assembled DNA into separate bins, representing different species.
 
-### Checkpoint 5 13/5: Phylogenetic Binning
+### Checkpoint 2, 24/4: Binning Deadline
+
+### 4. Quality Control of Assembly and Bins: Quast; Runtime Estimation: ~45 mins. CheckM; Runtime Estimation: ~2h.
+
+### 5. Gene annotation: Prokka. Runtime Estimation:  ~ 1h
+
+### Checkpoint 3, 2/5: QC of Assembly/Bins and Annotation.
+
+### 6. Expression level, RNA Mapping: BWA. Runtime Estimation: ~4-6h
+
+### Checkpoint 4, 7/5: RNA Mapping Deadline.
+
+### 7. Phylogenic placement of Bins: Phylophlan. Rumtime Estimation: ~6h
+
+### Checkpoint 5, 13/5: Phylogenetic Binnin
