@@ -27,7 +27,7 @@ This study uses a metagenomic approach to map the activity of bacterias who inha
 Fast and easy method of evaluating the quality of the reads to raise flags about problems in our raw data before we
 initialize our heavier pipelines.
 
-### 1.b Trimming: Trimmomatic Runtime estimation: Unknown. Only used on a test subset
+### 1.b Trimming: Trimmomatic Runtime estimation: Unknown. Only used on the RNA.
 Trimmomatic trims bad quality reads as well as removes the Illumina adapters from the library prep.
 
 _NOTE FROM LAB MANUAL:_ Trimmomatic will perform the different filtering steps in the same order
@@ -76,6 +76,8 @@ Prokka is a software tool to annotate bacterial (or archaeal/viral) genomes. Pro
 ### Checkpoint 3, 2/5: QC of Assembly/Bins and Annotation.
 
 ### 6. Expression level, RNA Mapping: BWA. Runtime Estimation: ~4-6h
+
+TODO: Do we need to do RNA assembly or is it enough with a read mapping?
 
 BWA is a package for mapping low-divergent sequences against a reference
 genome, as long as they do not contain an exon-intron structure
