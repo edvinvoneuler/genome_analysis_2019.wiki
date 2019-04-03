@@ -87,6 +87,7 @@ This will be used to map the transcriptome (exones only) to the reference genome
 ### 7. Phylogenic placement of Bins: Phylophlan. Rumtime Estimation: ~6h
 
 Phylophlan is a computational pipeline specialized for metagenomic sequence data and used for reconstructing phylogenetic trees based on genome sequence information.
+
 _NOTE FROM LAB MANUAL:_
 
 You have to install Phylophlan in your home in UPPMAX. Use the following
