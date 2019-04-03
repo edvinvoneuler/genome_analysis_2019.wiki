@@ -4,7 +4,7 @@ This study uses a metagenomic approach to map the activity of bacterias who inha
 
 ## Main Analysis:
 
-* Reads Quality Control (+ Trimming of test set)
+* Reads Quality Control (+ Trimming of RNA)
 * Metagenomic Assembly
 * Binning Assembly
 * Quality check of assembly and bins
