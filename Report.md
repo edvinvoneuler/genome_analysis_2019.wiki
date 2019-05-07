@@ -10,10 +10,12 @@ This study uses a metagenomic approach to map the activity of bacterias who inha
 
 ## FastQC
 
-The DNA-samples were already trimmed which was confirmed by FastQC
+We were supplied with trimmed DNA- and untrimmed RNA samples. They were all ran through FastQC to determine read quality.
 
-![DNA_TRIMMED](https://imgur.com/vlIwsq0)
+![DNA_TRIMMED](https://i.imgur.com/vlIwsq0.jpg)
 Figure 1. Read quality of a trimmed DNA sample SRR4342129, forward strand
+
+The DNA-samples were already trimmed which was confirmed by FastQC by them having good quality of the remaining reads.
 
 ![RNA_UNTRIMMED](https://i.imgur.com/tPvgEO5.jpg)
 Figure 2. Read quality of am untrimmed RNA sample SRR4342137, reverse strand.
