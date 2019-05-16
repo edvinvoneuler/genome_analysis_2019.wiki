@@ -22,4 +22,5 @@ Figure 2. Read quality of am untrimmed RNA sample SRR4342137, reverse strand.
 
 The RNA samples had too low quality and therefore needed to be trimmed.
 
+![RNA_TRIMMED](https://i.imgur.com/7f48qVN.jpg)
 
