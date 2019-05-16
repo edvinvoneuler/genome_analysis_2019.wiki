@@ -18,9 +18,9 @@ Figure 1. Read quality of a trimmed DNA sample SRR4342129, forward strand
 The DNA-samples were already trimmed which was confirmed by FastQC by them having good quality of the remaining reads.
 
 ![RNA_UNTRIMMED](https://i.imgur.com/tPvgEO5.jpg)
-Figure 2. Read quality of am untrimmed RNA sample SRR4342137, reverse strand.
+Figure 2. Read quality of a untrimmed RNA sample SRR4342137, reverse strand.
 
 The RNA samples had too low quality and therefore needed to be trimmed.
 
 ![RNA_TRIMMED](https://i.imgur.com/7f48qVN.jpg)
-
+Figure 3. Read quality of the trimmed RNA sample SRR4342137, reverse strand.
