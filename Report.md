@@ -22,5 +22,7 @@ Figure 2. Read quality of a untrimmed RNA sample SRR4342137, reverse strand.
 
 The RNA samples had too low quality and therefore needed to be trimmed.
 
+## Trimmomatic
+
 ![RNA_TRIMMED](https://i.imgur.com/7f48qVN.jpg)
-Figure 3. Read quality of the trimmed RNA sample SRR4342137, reverse strand.
+Figure 3. FastQC output after Trimmomatic showing read quality of the trimmed RNA sample SRR4342137, reverse strand.
