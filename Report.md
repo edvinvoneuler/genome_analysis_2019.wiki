@@ -33,7 +33,7 @@ Post trimming the RNA samples were of high enough quality to be used.
 
 The two samples were assembled using metaBat with default settings and was evaluated using metaQUAST with the resulting statistics seen in Table 1.
 
-Table 1. MetaQUAST stats for the assembly.
+Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig is >= 500bp.
 
 | Assembly                   | final.contigs |
 |----------------------------|---------------|
