@@ -26,3 +26,34 @@ The RNA samples had too low quality and therefore needed to be trimmed.
 
 ![RNA_TRIMMED](https://i.imgur.com/7f48qVN.jpg)
 Figure 3. FastQC output after Trimmomatic showing read quality of the trimmed RNA sample SRR4342137, reverse strand.
+
+Post trimming the RNA samples were of high enough quality to be used.
+
+## Assembly
+
+The two samples were assembled using metaBat with default settings and was evaluated using metaQUAST with the resulting statistics seen in Table 1.
+
+Table 1. MetaQUAST stats for the assembly.
+| Assembly                   | final.contigs |
+|----------------------------|---------------|
+| # contigs (>= 0 bp)        | 776424        |
+| # contigs (>= 1000 bp)     | 120277        |
+| # contigs (>= 5000 bp)     | 8697          |
+| # contigs (>= 10000 bp)    | 2698          |
+| # contigs (>= 25000 bp)    | 504           |
+| # contigs (>= 50000 bp)    | 120           |
+| Total length (>= 0 bp)     | 615242626     |
+| Total length (>= 1000 bp)  | 293430465     |
+| Total length (>= 5000 bp)  | 94824927      |
+| Total length (>= 10000 bp) | 54277869      |
+| Total length (>= 25000 bp) | 22446752      |
+| Total length (>= 50000 bp) | 9772708       |
+| # contigs                  | 364960        |
+| Largest contig             | 343433        |
+| Total length               | 459284351     |
+| GC (%)                     | 48.47         |
+| N50                        | 1441          |
+| N75                        | 784           |
+| L50                        | 66465         |
+| L75                        | 178252        |
+| # N's per 100 kbp          | 0.00          |
