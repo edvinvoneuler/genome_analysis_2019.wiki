@@ -67,7 +67,7 @@ For binning the assembly MetaBat was used, it produced 55 bins.
 
 ## Examination of bins
 
-# Bin 5:
+### Bin 5:
 
 Bin 5 was found in a clade of exclusively bins from the samples as seen in fig x.
 
