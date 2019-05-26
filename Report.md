@@ -84,6 +84,9 @@ Table 2. Gene expression levels in Bin 5.
 | Outer membrane efflux protein BepC |  12|    2|
 |Quercetin 2,3-dioxygenase|15|4|
 |Small heat shock protein IbpA|175|66|
+|Ferredoxin-2|1|10|
+|Zinc-type alcohol dehydrogenase-like protein|34|20|
+
 
 
 
