@@ -62,3 +62,31 @@ Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig i
 ## Binning
 
 For binning the assembly MetaBat was used, it produced 55 bins.
+
+
+
+## Examination of bins
+
+# Bin 5:
+
+Bin 5 was found in a clade of exclusively bins from the samples as seen in fig x.
+
+Figure X. Phyolgenetic placement of Bin 5. 
+![bin5tree](https://i.imgur.com/sfQMbJ4.png)
+
+The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_.
+MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samples.
+
+Table 2. Gene expression levels in Bin 5.
+
+| Gene | Sample X | Sample Y |
+|------------------------------------|----|-----|
+| Outer membrane efflux protein BepC |  12|    2|
+|Quercetin 2,3-dioxygenase|15|4|
+|Small heat shock protein IbpA|175|66|
+
+
+
+
+
+
