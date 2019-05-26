@@ -87,8 +87,12 @@ Table 2. Gene expression levels in Bin 5.
 |Ferredoxin-2|1|10|
 |Zinc-type alcohol dehydrogenase-like protein|34|20|
 |Nucleid-associated protein YbaB|311|32|
+|K(+)-stimulated pyrophosphate-energized sodium pump|1|8|
+|Cytosol aminopeptidase|207|26|
+|Acetate kinase|5|0|
+|Green-light absorbing proteorhodopsin|1|7|
 
-
+Ferredoxin and Quercetin 2,3-dioxygenase are both aerobic processes, 
 
 
 
