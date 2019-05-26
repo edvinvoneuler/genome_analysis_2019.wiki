@@ -86,6 +86,7 @@ Table 2. Gene expression levels in Bin 5.
 |Small heat shock protein IbpA|175|66|
 |Ferredoxin-2|1|10|
 |Zinc-type alcohol dehydrogenase-like protein|34|20|
+|Nucleid-associated protein YbaB|311|32|
 
 
 
