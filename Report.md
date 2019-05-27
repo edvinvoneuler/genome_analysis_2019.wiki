@@ -74,6 +74,47 @@ Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig i
 | Largest alignment           | 3512              |
 | Total aligned length        | 341413            |
 
+
+|Genome	|# fragments|Length, bp|# assemblies|Mean genome fraction, %|# misassembled blocks|
+|-------|-----------|----------|------------|-----------------------|---------------------|
+|Candidatus Nitrosoarchaeum limnia SFB1|1|1 772 718|1|0.349|7|
+|Crocinitomix catalasitica|71|4.622.888|1|0.025|7|
+|Endozoicomonas numazuensis|31|6.342.227|1|0.077|3|
+|Flavobacterium sp. SCGC AAA160 P02|80|2.544.614|1|0.120|8|
+|Nocardia puris|60|7.694.151|1|	0.010|	2|
+|Oceanicola granulosus HTCC2516|9|4.053.139|1|0.334|6|
+|Olavius algarvensis Delta 4 endosymbiont|172|6.996.717|1|0.025|8|
+|Planctomyces maris DSM 8797|125|7.777.997|1|0.024|3|
+|Planctomycetaceae bacterium FC18|57|6.529.821|1|0.009|3|
+|Planctomycetes bacterium SCGC AAA282 C19|71|873.207|1|0.047|0|
+|Polaribacter sp. Hel I 88|1|3.996.527|1|0.122|5|
+|Polyangium fumosum|201|12.981.589|1|0.005|4|
+|Prosthecobacter debontii|56|6.292.356|1|0.011|2|
+|Pseudoalteromonas sp. OCN003|2|4.815.987|1|0.139|8|
+|Pseudomonas aestusnigri|27|3.836.967|1|0.048|7|
+|Rhodobacteraceae bacterium HIMB11|34|3.098.747|1|6.961|25|
+|Rhodococcus koreensis|9|10.311.574|1|0.017|4|
+|Roseobacter sp. SK209 2 6|29|4.555.826|1|0.295|5|
+|Scytonema millei VB511283|17|5.969.679|1|0.001|0|
+|Serratia symbiotica|1|650.317|1|0.131|2|
+|Shewanella sp. ANA 3|2|5.251.146|1|0.131|5|
+|Shewanella woodyi ATCC 51908|1|5.935.403|1|0.133|4|
+|Streptomyces cyaneogriseus subsp. noncyanogenus|1|7.762.396|1|0.083|9|
+|Synechococcus sp. CC9311|1|2.606.748|1|0.401|12|
+|Syntrophus aciditrophicus|1|3.179.300|1|0.028|12|
+|Tenacibaculum sp. SG 28|17|2.801.347|1|0.091|6|
+|Thalassospira xiamenensis M 5 DSM 17429|2|4.768.950|1|0.080|7|
+|Thiohalobacter thiocyanaticus|2|3.299.615|1|0.085|7|
+|Thiorhodospira sibirica ATCC 700588|186|3.188.869|1|0.064|6|
+|Umezawaea tangerina|34|10.685.010|1|0.014|4|
+|Ureibacillus thermosphaericus|1|3.488.104|1|0.156|3|
+|Vibrio sinaloensis|50|4.537.917|1|0.037|0|
+|Vibrio tubiashii ATCC 19109|6|5.540.337|1|0.230|4|
+|alpha proteobacterium SCGC AAA015 O19|157|1.742.668|1|1.009|16|
+|gamma proteobacterium SCGC AB 629 P17|70|1.424.092|1|0.693|11|
+|marine gamma proteobacterium HTCC2080|25|3.576.081|1|0.231|14|
+
+
 ## Binning
 
 For binning the assembly MetaBat was used, it produced 55 bins.
