@@ -156,25 +156,28 @@ Ferredoxin and Quercetin 2,3-dioxygenase are both aerobic processes,
 ### Bin 15:
 | Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----| 
-|MBMIBEFO_04743	|212	|63|
-|MBMIBEFO_04744	|114	|33|
-|MBMIBEFO_04700	|3	|120|
-|MBMIBEFO_04670	|5	|32|
-|MBMIBEFO_04621	|396	|114|
-|MBMIBEFO_04620	|392	|374|
-|MBMIBEFO_04583	|363	|812|
-|MBMIBEFO_04550	|31	|121|
-|MBMIBEFO_04537	|57	|495|
-|MBMIBEFO_01360	|133	|1423|
-|MBMIBEFO_00103	|1	|419|
-|MBMIBEFO_00104|	0|97|
-|MBMIBEFO_00105|	5|1674|
-|MBMIBEFO_00106|	6|731|
-|MBMIBEFO_00107|	0|102|
-|MBMIBEFO_00108|	0|15|
-|MBMIBEFO_00109| 3|82|
-|MBMIBEFO_00110|3|237|
-|MBMIBEFO_00111	2||	167|
+|Hypothetical Protein|212	|63|
+|Hypothetical Protein	|114	|33|
+|L-rhamnose 1-dehydrogenase (NADP(+))	|3	|120|
+|Hypothetical Protein	|5	|32|
+|Hypothetical Protein	|396	|114|
+|Hypothetical Protein	|392	|374|
+|Plastocyanin|363	|812|
+|Metallothiol transferase FosB	|31	|121|
+|Hypothetical Protein	|57	|495|
+|Hypothetical Protein	|133	|1423|
+|Hypothetical Protein	|1	|419|
+|Hypothetical Protein|	0|97|
+|Hypothetical Protein|	5|1674|
+|Hypothetical Protein|	6|731|
+|Hypothetical Protein|	0|102|
+|Hypothetical Protein| 3|82|
+|Hypothetical Protein|3|237|
+|Hypothetical Protein	|2|	167|
+
+
+
+
 
 
 
