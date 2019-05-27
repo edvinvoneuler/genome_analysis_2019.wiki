@@ -35,29 +35,44 @@ The two samples were assembled using MegaHit with default settings and was evalu
 
 Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig is >= 500bp.
 
-| Assembly                   | final.contigs |
-|----------------------------|---------------|
-| # contigs (>= 0 bp)        | 776424        |
-| # contigs (>= 1000 bp)     | 120277        |
-| # contigs (>= 5000 bp)     | 8697          |
-| # contigs (>= 10000 bp)    | 2698          |
-| # contigs (>= 25000 bp)    | 504           |
-| # contigs (>= 50000 bp)    | 120           |
-| Total length (>= 0 bp)     | 615242626     |
-| Total length (>= 1000 bp)  | 293430465     |
-| Total length (>= 5000 bp)  | 94824927      |
-| Total length (>= 10000 bp) | 54277869      |
-| Total length (>= 25000 bp) | 22446752      |
-| Total length (>= 50000 bp) | 9772708       |
-| # contigs                  | 364960        |
-| Largest contig             | 343433        |
-| Total length               | 459284351     |
-| GC (%)                     | 48.47         |
-| N50                        | 1441          |
-| N75                        | 784           |
-| L50                        | 66465         |
-| L75                        | 178252        |
-| # N's per 100 kbp          | 0.00          |
+| Assembly                    | final.contigs     |
+|-----------------------------|-------------------|
+| # contigs (>= 0 bp)         | 776424            |
+| # contigs (>= 1000 bp)      | 120277            |
+| # contigs (>= 5000 bp)      | 8697              |
+| # contigs (>= 10000 bp)     | 2698              |
+| # contigs (>= 25000 bp)     | 504               |
+| # contigs (>= 50000 bp)     | 120               |
+| Total length (>= 0 bp)      | 615242626         |
+| Total length (>= 1000 bp)   | 293430465         |
+| Total length (>= 5000 bp)   | 94824927          |
+| Total length (>= 10000 bp)  | 54277869          |
+| Total length (>= 25000 bp)  | 22446752          |
+| Total length (>= 50000 bp)  | 9772708           |
+| # contigs                   | 364960            |
+| Largest contig              | 343433            |
+| Total length                | 459284351         |
+| Reference length            | 177983132         |
+| N50                         | 1441              |
+| N75                         | 784               |
+| L50                         | 66465             |
+| L75                         | 178252            |
+| # misassemblies             | 20                |
+| # misassembled contigs      | 15                |
+| Misassembled contigs length | 19017             |
+| # local misassemblies       | 10                |
+| # scaffold gap ext. mis.    | 0                 |
+| # scaffold gap loc. mis.    | 0                 |
+| # unaligned mis. contigs    | 76                |
+| # unaligned contigs         | 363754 + 669 part |
+| Unaligned length            | 458827327         |
+| Genome fraction (%)         | 0.220             |
+| Duplication ratio           | 1.484             |
+| # N's per 100 kbp           | 0.00              |
+| # mismatches per 100 kbp    | 4114.18           |
+| # indels per 100 kbp        | 69.42             |
+| Largest alignment           | 3512              |
+| Total aligned length        | 341413            |
 
 ## Binning
 
