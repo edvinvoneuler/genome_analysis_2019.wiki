@@ -74,6 +74,9 @@ Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig i
 | Largest alignment           | 3512              |
 | Total aligned length        | 341413            |
 
+From metaQuast we aquire putative taxa derived from comparing 16S sequences. However, as seen in Table 1. only 22% of the genomes of the taxa were aligned and only approximately 1500 out of the 364960 actually aligned to the references, so there's a lot of unaligned contigs still in the sample.
+
+Table 2. References from the 16S database from metaQuast blast search.
 
 |Genome	|# fragments|Length, bp|# assemblies|Mean genome fraction, %|# misassembled blocks|
 |-------|-----------|----------|------------|-----------------------|---------------------|
