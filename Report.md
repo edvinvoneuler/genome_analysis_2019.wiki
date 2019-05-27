@@ -138,7 +138,7 @@ MetaQuast yielded two genomes from that family that were aligned to the assembly
 
 Table 2. Gene expression levels in Bin 5.
 
-| Gene | Sample X | Sample Y |
+| Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----|
 | Outer membrane efflux protein BepC |  12|    2|
 |Quercetin 2,3-dioxygenase|15|4|
