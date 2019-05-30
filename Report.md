@@ -118,10 +118,69 @@ Table 2. References from the 16S database from metaQuast blast search.
 |marine gamma proteobacterium HTCC2080|25|3.576.081|1|0.231|14|
 
 
-## Binning
+## Binning and binning evaluation.
 
-For binning the assembly MetaBat was used, it produced 55 bins.
+For binning the assembly MetaBat was used, it produced 55 bins and was bin evaluation was performed with CheckM using the _qa_ option.
 
+|Bin Id|Marker lineage|# genomes|# markers|# marker sets|0|1|2|3|4|5+|Completeness|Contamination|Strain heterogeneity|
+|-----|-----------|----|--|--|-|-|-|-|-|--|------|-------|----|
+|bin40|root (UID1)|5656|56|24|0|0|0|0|0|56|100.00|1362.91|1.51|
+|bin17|k__Bacteria (UID203)|5449|104|58|1|11|20|36|27|9|98.28|156.30|31.32|
+|bin49|k__Bacteria (UID203)|5449|104|58|2|81|21|0|0|0|96.55|11.36|14.29|
+|bin16|k__Bacteria (UID203)|5449|104|58|2|28|69|4|1|0|96.55|86.05|20.69|
+|bin29|k__Bacteria (UID2565)|2921|143|87|4|128|11|0|0|0|96.48|5.33|0.00|
+|bin45|c__Gammaproteobacteria (UID4274)|112|577|287|76|494|7|0|0|0|94.94|1.50|0.00|
+|bin9|k__Bacteria (UID203)|5449|104|58|3|28|36|25|12|0|94.83|128.76|31.15|
+|bin11|k__Bacteria (UID2565)|2921|142|87|8|133|1|0|0|0|94.47|1.15|100.00|
+|bin23|k__Archaea (UID2)|207|149|107|7|15|22|47|38|20|93.46|215.66|14.45|
+|bin54|k__Bacteria (UID203)|5449|102|56|5|15|68|14|0|0|92.86|82.95|5.45|
+|bin26|k__Bacteria (UID2495)|2993|147|91|24|123|0|0|0|0|91.21|0.00|0.00|
+|bin15|k__Archaea (UID2)|207|145|103|15|52|44|26|5|3|89.89|98.54|17.03|
+|bin33|k__Bacteria (UID203)|5449|104|58|8|21|63|12|0|0|87.93|62.81|11.11|
+|bin18|k__Bacteria (UID203)|5449|104|58|36|58|10|0|0|0|87.54|12.93|10.00|
+|bin53|k__Bacteria (UID2565)|2921|146|90|18|127|1|0|0|0|86.33|1.11|0.00|
+|bin41|c__Gammaproteobacteria (UID4267)|119|544|284|65|467|12|0|0|0|85.79|3.08|25.00|
+|bin8|k__Archaea (UID2)|207|149|107|21|68|60|0|0|0|84.51|43.61|51.67|
+|bin6|k__Bacteria (UID203)|5449|104|58|47|57|0|0|0|0|84.48|0.00|0.00|
+|bin5|k__Bacteria (UID203)|5449|104|58|10|62|31|1|0|0|84.48|21.29|64.71|
+|bin48|k__Bacteria (UID2565)|2921|142|87|29|102|10|1|0|0|81.57|7.38|15.38|
+|bin4|p__Cyanobacteria (UID2143)|129|472|368|80|379|13|0|0|0|81.34|2.99|38.46|
+|bin50|k__Bacteria (UID203)|5449|104|58|21|49|33|1|0|0|80.02|12.15|2.78|
+|bin37|p__Euryarchaeota (UID3)|148|188|125|46|141|1|0|0|0|78.35|0.80|0.00|
+|bin39|k__Bacteria (UID203)|5449|104|58|18|55|25|4|2|0|77.76|30.56|2.04|
+|bin36|p__Bacteroidetes (UID2605)|350|316|210|73|233|9|1|0|0|77.29|3.62|8.33|
+|bin30|f__Rhodobacteraceae (UID3360)|56|582|313|143|266|161|12|0|0|74.91|33.44|27.92|
+|bin1|p__Euryarchaeota (UID3)|148|188|125|40|146|2|0|0|0|73.20|1.60|50.00|
+|bin32|o__Actinomycetales (UID1663)|488|310|185|73|228|7|2|0|0|72.99|2.43|53.85|
+|bin22|k__Bacteria (UID2565)|2921|140|85|36|96|3|5|0|0|69.55|0.94|0.00|
+|bin42|p__Actinobacteria (UID1454)|732|199|116|68|125|6|0|0|0|64.15|4.53|83.33|
+|bin7|k__Bacteria (UID203)|5449|103|57|40|43|15|5|0|0|59.49|18.59|70.00|
+|bin25|k__Bacteria (UID2982)|88|230|148|98|129|3|0|0|0|58.46|1.69|0.00|
+|bin10|k__Bacteria (UID1452)|924|151|101|64|86|1|0|0|0|57.44|0.99|0.00|
+|bin51|p__Euryarchaeota (UID3)|148|188|125|91|92|5|0|0|0|49.95|3.47|0.00|
+|bin19|k__Bacteria (UID203)|5449|104|58|71|24|9|0|0|0|46.72|13.28|44.44|
+|bin46|k__Bacteria (UID2495)|2993|147|91|86|50|6|3|2|0|43.94|16.48|25.93|
+|bin38|k__Bacteria (UID3187)|2258|190|119|98|91|1|0|0|0|42.06|0.05|0.00|
+|bin35|k__Bacteria (UID203)|5449|104|58|75|18|10|1|0|0|40.00|15.52|7.69|
+|bin14|k__Bacteria (UID203)|5449|104|58|77|26|1|0|0|0|39.66|1.72|0.00|
+|bin2|k__Bacteria (UID203)|5449|104|58|74|30|0|0|0|0|36.21|0.00|0.00|
+|bin24|k__Bacteria (UID203)|5449|104|58|84|20|0|0|0|0|33.62|0.00|0.00|
+|bin44|k__Bacteria (UID203)|5449|103|57|83|20|0|0|0|0|32.46|0.00|0.00|
+|bin47|k__Bacteria (UID203)|5449|104|58|83|21|0|0|0|0|28.10|0.00|0.00|
+|bin13|k__Bacteria (UID203)|5449|104|58|84|20|0|0|0|0|23.79|0.00|0.00|
+|bin12|k__Bacteria (UID2982)|88|230|148|162|67|1|0|0|0|19.35|0.04|0.00|
+|bin34|k__Bacteria (UID203)|5449|103|58|93|10|0|0|0|0|15.52|0.00|0.00|
+|bin3|k__Bacteria (UID203)|5449|104|58|96|8|0|0|0|0|12.93|0.00|0.00|
+|bin31|k__Bacteria (UID203)|5449|104|58|89|15|0|0|0|0|12.72|0.00|0.00|
+|bin27|k__Bacteria (UID2565)|2921|142|87|115|26|1|0|0|0|10.64|0.07|0.00|
+|bin20|k__Archaea (UID2)|207|149|107|141|8|0|0|0|0|7.48|0.00|0.00|
+|bin21|k__Bacteria (UID203)|5449|104|58|100|4|0|0|0|0|6.90|0.00|0.00|
+|bin52|root (UID1)|5656|56|24|55|1|0|0|0|0|4.17|0.00|0.00|
+|bin55|k__Bacteria (UID203)|5449|103|57|100|3|0|0|0|0|0.48|0.00|0.00|
+|bin43|root (UID1)|5656|56|24|56|0|0|0|0|0|0.00|0.00|0.00|
+|bin28|root (UID1)|5656|56|24|56|0|0|0|0|0|0.00|0.00|0.00|
+
+The results from checkM was filtered to only keep bins with <100 Contamination and >80 Completeness in order to not minimize the bins with contigs from multiple species.
 
 
 ## Examination of bins
@@ -136,7 +195,7 @@ Figure X. Phyolgenetic placement of Bin 5.
 The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_.
 MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samples.
 
-Table 2. Gene expression levels in Bin 5.
+Table 3 Gene expression levels in Bin 5.
 
 | Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----|
@@ -151,9 +210,11 @@ Table 2. Gene expression levels in Bin 5.
 |Acetate kinase|5|0|
 |Green-light absorbing proteorhodopsin|1|7|
 
-Ferredoxin and Quercetin 2,3-dioxygenase are both aerobic processes, 
+The examined proteins from Bin 5 does not reveal any distinct hypoxic or oxic features
 
 ### Bin 15:
+
+Table. 4
 | Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----| 
 |Hypothetical Protein|212	|63|
@@ -175,11 +236,30 @@ Ferredoxin and Quercetin 2,3-dioxygenase are both aerobic processes,
 |Hypothetical Protein|3|237|
 |Hypothetical Protein	|2|	167|
 
+Many highly expressed proteins in bin 15 are hitherto uncategorized. This is not surprising as the study is focused at revealing previously uncultivated organisms. It is likely that some of them are involved in the survival in hypoxic environments.
 
 
 
+![bin15_phylo](https://imgur.com/2kTWv1V)
 
+The nearest neighbor of bin 15 is _Nitrosopumilus maritimus_, a archaea capable of surviving in harsh, oligotrophic environments low on DO.
 
+## Bin 49
+
+Table 5. Top 10 expressed proteins in bin 49.
+
+|     | bin49_gene                            | Oxic    | Hypoxic |
+|-----|---------------------------------------|---------|---------|
+| 121 | hypothetical protein                  | 200     | 0       |
+| 175 | hypothetical protein                  | 6       | 104     |
+| 73  | hypothetical protein                  | 14      | 90      |
+| 35  | hypothetical protein                  | 9       | 89      |
+| 194 | Fimbrial protein                      | 5       | 83      |
+| 115 | hypothetical protein                  | 7       | 75      |
+| 4   | hypothetical protein                  | 73      | 41      |
+| 70  | hypothetical protein                  | 1       | 72      |
+| 6   | Isocitrate dehydrogenase [NADP]       | 3       | 69      |
+| 39  | NADH-quinone oxidoreductase subunit L | 5       | 68      |
 
 
 
