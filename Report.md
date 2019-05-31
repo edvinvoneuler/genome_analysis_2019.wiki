@@ -316,3 +316,26 @@ Bin 16 belongs to the same clade as bin 49, so they share their closest neighbou
 ![bin29](https://i.imgur.com/bdZLvs8.png)
 
 Closest neighbor: _Blastopirellula marina_
+
+### Bin 45:
+
+|    | bin45_gene                                       | Oxic    | Hypoxic |
+|----|--------------------------------------------------|---------|---------|
+| 9  | Alpha-keto acid-binding periplasmic protein TakP | 0       | 59      |
+| 2  | A-type flagellin                                 | 0       | 48      |
+| 53 | 60 kDa chaperonin                                | 44      | 40      |
+| 47 | hypothetical protein                             | 0       | 37      |
+| 43 | 3-hydroxylaminophenol mutase                     | 1       | 34      |
+| 38 | hypothetical protein                             | 7       | 24      |
+| 31 | hypothetical protein                             | 0       | 21      |
+| 27 | Methylmalonyl-CoA carboxyltransferase 5S subunit | 2       | 20      |
+| 32 | Poly(3-hydroxyalkanoate) polymerase subunit PhaE | 0       | 20      |
+| 30 | Ammonia channel                                  | 0       | 18      |
+
+Highly expressed in Hypoxic area, Thrash _et al._ had many overexpressed pumping proteins and bin 45 has a high expression of the Ammonia channel.
+
+![bin45](https://i.imgur.com/zgjnCj8.png)
+
+It's closes neighbours are two gammaproteobacteria, as predicted by CheckM and also present in metaQuast references.
+
+One is of unclassified family; _Endoriftia persephone_ and the other _Allochromatium vinosum_. Their features sulfur oxidizing capabilites as well as hypoxic fitness.
