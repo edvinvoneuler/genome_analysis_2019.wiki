@@ -1,11 +1,3 @@
-# Abstract
-
-##TODO
-
-# Introduction
-
-This study uses a metagenomic approach to map the activity of bacterias who inhabit so called "dead zones", aquatiq areas with low levels of disolved oxygen. Metagenomic de novo assembly makes it possible to detect novel uncultivateable species and mapping their transcriptome can help us understand their metabolic roles and activity in these areas.
-
 # Results
 
 ## FastQC
