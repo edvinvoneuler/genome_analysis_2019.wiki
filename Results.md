@@ -70,6 +70,8 @@ From metaQuast we aquire putative taxa derived from comparing 16S sequences. How
 
 The N50 is value is alright at 1441bp, it's not the only relevant statistic of an assembly but it is more reliable compared to using avg. contig length or number of contigs as it takes the larger contigs into larger consideration as the assembly is very likely to have a high number of very small contigs that would scew those values.
 
+Thrash _et al._ got approximately 28.000 contigs with a size larger than 3kbp, compared to my assembly with 8697 contigs > 5000kbp. I think considering that my assembly is based on a small subset of the data available to _Trash et al_ it is to be expected that mine is slightly more fragmented as less data would mean a higher chance of non-overlapping k-mers.
+
 Table 2. References from the 16S database from metaQuast blast search.
 
 |Genome	|# fragments|Length, bp|# assemblies|Mean genome fraction, %|# misassembled blocks|
