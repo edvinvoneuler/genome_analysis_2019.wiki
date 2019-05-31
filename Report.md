@@ -269,7 +269,7 @@ Table 6. Top 10 expressed proteins in bin 49.
 
 There are no proteins that would indicate a adaptation to hypoxic life except that it has highly expressed dehydrogenases so at least it's metabolically active.
 
-![bin49](https://imgur.com/B4Ni7He)
+![bin49](https://i.imgur.com/B4Ni7He.png)
 
 Figure 5. Phylogenetic placement of Bin 49.
 
@@ -294,7 +294,7 @@ Table 7. Bin 16 top 10 expressed proteins.
 
 It seems to be more active in the hypoxic environment, especially considering the high expression of Ubiquinone.
 
-![bin16](https://imgur.com/B4Ni7He)
+![bin16](https://i.imgur.com/B4Ni7He.png)
 
 Bin 16 belongs to the same clade as bin 49, so they share their closest neighbour.
 
