@@ -309,7 +309,10 @@ Bin 16 belongs to the same clade as bin 49, so they share their closest neighbou
 | 25 | hypothetical protein                                         | 3       | 26      |
 | 30 | RNA polymerase principal sigma factor HrdA                   | 26      | 13      |
 | 48 | hypothetical protein                                         | 22      | 10      |
-| 23 | Glutamate-1-semialdehyde 2%2C1-aminomutase 1                 | 2       | 22      |
+| 23 | Glutamate-1-semialdehyde 2,2C1-aminomutase 1                 | 2       | 22      |
 | 22 | Putative S-adenosyl-L-methionine-dependent methyltransferase | 21      | 8       |
 | 11 | Outer membrane protein assembly factor BamD                  | 6       | 14      |
 
+![bin29](https://i.imgur.com/bdZLvs8.png)
+
+Closest neighbor: _Blastopirellula marina_
