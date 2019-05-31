@@ -202,11 +202,11 @@ CDS: 4706
 |--------|--------|-------|-----|
 |contigs:| 659    |892    |241  |
 |bases:  | 2999899|3997410|3076118|
-|tmRNA:  | 1      |       ||
-|tRNA:   | 18     |59     |41|
-|repeat region||1|
-|rRNA    |        ||3      |
-|CDS:    |2846    |4706   |2826|
+|tmRNA:  | 1      |       |     |
+|tRNA:   | 18     |59     |41   |
+|repeat region|   |       |1    |
+|rRNA    |        |3      |     |
+|CDS:    |2846    |4706   |2826 |
 
 
 ## Bin Expression Level and Phyologenetic Placement:
@@ -219,7 +219,7 @@ Bin 5 was found in a clade of exclusively bins from the samples as seen in Figur
 
 Figure 4. Phyolgenetic placement of Bin 5. 
 
-The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_. MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samples.
+The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_. MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samles.
 
 Table 4. Gene expression levels in Bin 5.
 
