@@ -247,7 +247,7 @@ Table. 5. Bin 15 Expression levels
 |Hypothetical Protein|3|237|
 |Hypothetical Protein	|2|	167|
 
-Many highly expressed proteins in bin 15 are hitherto uncategorized. This is not surprising as the study is focused at revealing previously uncultivated organisms. It is likely that some of them are involved in the survival in hypoxic environments.
+Many highly expressed proteins in bin 15 are so far uncategorized. This is not surprising as the study is focused at revealing previously uncultivated organisms. It is likely that some of them are involved in the survival in hypoxic environments.
 
 
 
