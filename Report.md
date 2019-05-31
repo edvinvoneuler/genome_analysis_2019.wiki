@@ -76,6 +76,8 @@ Table 1. MetaQUAST stats for the assembly. Unless otherwise specified a contig i
 
 From metaQuast we aquire putative taxa derived from comparing 16S sequences. However, as seen in Table 1. only 22% of the genomes of the taxa were aligned and only approximately 1500 out of the 364960 actually aligned to the references, so there's a lot of unaligned contigs still in the sample.
 
+The N50 is value is alright at 1441bp, it's not the only relevant statistic of an assembly but it is more reliable compared to using avg. contig length or number of contigs as it takes the larger contigs into larger consideration as the assembly is very likely to have a high number of very small contigs that would scew those values.
+
 Table 2. References from the 16S database from metaQuast blast search.
 
 |Genome	|# fragments|Length, bp|# assemblies|Mean genome fraction, %|# misassembled blocks|
@@ -116,6 +118,7 @@ Table 2. References from the 16S database from metaQuast blast search.
 |alpha proteobacterium SCGC AAA015 O19|157|1.742.668|1|1.009|16|
 |gamma proteobacterium SCGC AB 629 P17|70|1.424.092|1|0.693|11|
 |marine gamma proteobacterium HTCC2080|25|3.576.081|1|0.231|14|
+
 
 
 ## Binning and binning evaluation.
@@ -261,13 +264,8 @@ Table 5. Top 10 expressed proteins in bin 49.
 | 6   | Isocitrate dehydrogenase [NADP]       | 3       | 69      |
 | 39  | NADH-quinone oxidoreductase subunit L | 5       | 68      |
 
+There are no proteins that would indicate a adaptation to hypoxic life except that it has highly expressed dehydrogenases so at least it's metabolically active.
 
+![bin49](https://imgur.com/p98qveR)
 
-
-
-
-
-
-
-
-
+Its closest neighbor is _Thermodesulfovibrio yellowstonii_, which is a sulfur reducing theromophilic bacteria. This is well in line with the article as they found many sulfur reducing bacteria.
