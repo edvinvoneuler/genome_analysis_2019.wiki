@@ -188,7 +188,7 @@ Table 3.
 The results from checkM was filtered to only keep bins with <100 Contamination and >80 Completeness in order to not minimize the bins with contigs from multiple species.
 
 
-## Bin Expression Level and Phyologenetic Placement.
+## Bin Expression Level and Phyologenetic Placement:
 
 ### Bin 5:
 
@@ -358,4 +358,28 @@ Bin 11 weren't very active in either of the samples.'
 
 ![bin11](https://i.imgur.com/ADfHPY5.png)
 
-Once again a whole clade of bins. The closest clade contained 
+Once again a whole clade of bins. Closest phylogenetic ID belongs to_Blastopirellula marina_, same as bin 11.
+
+### Bin 54
+
+|    | bin54_gene                                           | Oxic    | Hypoxic |
+|----|------------------------------------------------------|---------|---------|
+| 16 | F420H(2)-dependent quinone reductase                 | 50      | 224     |
+| 3  | Phenylalanine--tRNA ligase beta subunit              | 13      | 101     |
+| 15 | Chaperone protein DnaK                               | 43      | 8       |
+| 46 | Elongation factor Tu                                 | 23      | 8       |
+| 32 | DNA-directed RNA polymerase subunit beta'            | 14      | 23      |
+| 48 | ATP-dependent Clp protease ATP-binding subunit ClpC1 | 21      | 4       |
+| 30 | Elongation factor Tu                                 | 19      | 8       |
+| 51 | 2-hydroxy-3-oxopropionate reductase                  | 2       | 19      |
+| 33 | DNA-directed RNA polymerase subunit beta             | 17      | 0       |
+| 35 | hypothetical protein                                 | 15      | 2       |
+
+![bin 54](https://i.imgur.com/O9XDClV.png)
+Taxonomic placement: _Acidimicrobium ferrooxidans_
+
+## Conclusion
+
+There are clear differences between the oxic and hypoxic zone, and certain pathways such as sulfor oxidizing/reducing seems more common. I think that I was too strict in separating bins, as many bins are in clades of exclusively other bins they should probably be merged to allow for more comprehensive analysis of the expression levels, instead of being very fragmented like now.
+
+In comparison with the article organism using sulfur and a high expression of ion pumps were found in my bins as well as theirs.
