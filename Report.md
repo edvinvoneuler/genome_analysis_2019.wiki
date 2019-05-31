@@ -125,6 +125,8 @@ Table 2. References from the 16S database from metaQuast blast search.
 
 For binning the assembly MetaBat was used, it produced 55 bins and was bin evaluation was performed with CheckM using the _qa_ option.
 
+Table 3.
+
 |Bin Id|Marker lineage|# genomes|# markers|# marker sets|0|1|2|3|4|5+|Completeness|Contamination|Strain heterogeneity|
 |-----|-----------|----|--|--|-|-|-|-|-|--|------|-------|----|
 |bin40|root (UID1)|5656|56|24|0|0|0|0|0|56|100.00|1362.91|1.51|
@@ -186,19 +188,19 @@ For binning the assembly MetaBat was used, it produced 55 bins and was bin evalu
 The results from checkM was filtered to only keep bins with <100 Contamination and >80 Completeness in order to not minimize the bins with contigs from multiple species.
 
 
-## Examination of bins
+## Bin Expression Level and Phyologenetic Placement.
 
 ### Bin 5:
 
 Bin 5 was found in a clade of exclusively bins from the samples as seen in fig x.
 
-Figure X. Phyolgenetic placement of Bin 5. 
 ![bin5tree](https://i.imgur.com/sfQMbJ4.png)
 
-The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_.
-MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samples.
+Figure 4. Phyolgenetic placement of Bin 5. 
 
-Table 3 Gene expression levels in Bin 5.
+The neighbouring clades were of varying genuses but all of the family _Rhodobacteraceae_. MetaQuast yielded two genomes from that family that were aligned to the assembly so it is likely that one or more bacteria from that family is present in the samples.
+
+Table 4. Gene expression levels in Bin 5.
 
 | Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----|
@@ -217,7 +219,8 @@ The examined proteins from Bin 5 does not reveal any distinct hypoxic or oxic fe
 
 ### Bin 15:
 
-Table. 4
+Table. 5. Bin 15 Expression levels
+
 | Gene | Oxic Sample | Hypoxic Sample |
 |------------------------------------|----|-----| 
 |Hypothetical Protein|212	|63|
@@ -245,11 +248,11 @@ Many highly expressed proteins in bin 15 are hitherto uncategorized. This is not
 
 ![bin15_phylo](https://imgur.com/2kTWv1V)
 
-The nearest neighbor of bin 15 is _Nitrosopumilus maritimus_, a archaea capable of surviving in harsh, oligotrophic environments low on DO.
+The nearest neighbor of bin 15 is _Nitrosopumilus maritimus_, a archaea capable of surviving in harsh, oligotrophic environments low on DO. CheckM also predicted bin 15 to be an Archaea.
 
-## Bin 49
+### Bin 49
 
-Table 5. Top 10 expressed proteins in bin 49.
+Table 6. Top 10 expressed proteins in bin 49.
 
 |     | bin49_gene                            | Oxic    | Hypoxic |
 |-----|---------------------------------------|---------|---------|
@@ -266,6 +269,47 @@ Table 5. Top 10 expressed proteins in bin 49.
 
 There are no proteins that would indicate a adaptation to hypoxic life except that it has highly expressed dehydrogenases so at least it's metabolically active.
 
-![bin49](https://imgur.com/p98qveR)
+![bin49](https://imgur.com/B4Ni7He)
+
+Figure 5. Phylogenetic placement of Bin 49.
 
 Its closest neighbor is _Thermodesulfovibrio yellowstonii_, which is a sulfur reducing theromophilic bacteria. This is well in line with the article as they found many sulfur reducing bacteria.
+
+### Bin 16
+
+Table 7. Bin 16 top 10 expressed proteins.
+
+|     | bin16_gene                                       | Oxic    | Hypoxic |
+|-----|--------------------------------------------------|---------|---------|
+| 224 | putative transport protein MmpL9                 | 128     | 831     |
+| 161 | hypothetical protein                             | 34      | 62      |
+| 7   | Ribosomal protein S12 methylthiotransferase RimO | 5       | 57      |
+| 204 | Ubiquinone biosynthesis O-methyltransferase      | 6       | 48      |
+| 87  | hypothetical protein                             | 17      | 46      |
+| 57  | Chaperone protein DnaK                           | 11      | 45      |
+| 108 | hypothetical protein                             | 10      | 42      |
+| 153 | hypothetical protein                             | 10      | 40      |
+| 23  | hypothetical protein                             | 4       | 39      |
+| 207 | Poly-beta-1,2C6-N-acetyl-D-glucosamine synthase  | 5       | 36      |
+
+It seems to be more active in the hypoxic environment, especially considering the high expression of Ubiquinone.
+
+![bin16](https://imgur.com/B4Ni7He)
+
+Bin 16 belongs to the same clade as bin 49, so they share their closest neighbour.
+
+### Bin 29
+
+|    | bin29_gene                                                   | Oxic    | Hypoxic |
+|----|--------------------------------------------------------------|---------|---------|
+| 26 | hypothetical protein                                         | 59      | 32      |
+| 46 | hypothetical protein                                         | 40      | 14      |
+| 0  | hypothetical protein                                         | 33      | 8       |
+| 45 | Serine/threonine-protein kinase PknB                         | 26      | 1       |
+| 25 | hypothetical protein                                         | 3       | 26      |
+| 30 | RNA polymerase principal sigma factor HrdA                   | 26      | 13      |
+| 48 | hypothetical protein                                         | 22      | 10      |
+| 23 | Glutamate-1-semialdehyde 2%2C1-aminomutase 1                 | 2       | 22      |
+| 22 | Putative S-adenosyl-L-methionine-dependent methyltransferase | 21      | 8       |
+| 11 | Outer membrane protein assembly factor BamD                  | 6       | 14      |
+
