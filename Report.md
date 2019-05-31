@@ -339,3 +339,23 @@ Highly expressed in Hypoxic area, Thrash _et al._ had many overexpressed pumping
 It's closes neighbours are two gammaproteobacteria, as predicted by CheckM and also present in metaQuast references.
 
 One is of unclassified family; _Endoriftia persephone_ and the other _Allochromatium vinosum_. Their features sulfur oxidizing capabilites as well as hypoxic fitness.
+
+### Bin 11:
+
+|    | bin11_gene                               | Oxic    | Hypoxic |
+|----|------------------------------------------|---------|---------|
+| 7  | 60 kDa chaperonin 1                      | 10      | 14      |
+| 2  | hypothetical protein                     | 3       | 12      |
+| 3  | Creatinine amidohydrolase                | 10      | 10      |
+| 6  | NADH-quinone oxidoreductase subunit N    | 0       | 10      |
+| 0  | hypothetical protein                     | 0       | 9       |
+| 5  | Elongation factor Tu                     | 8       | 7       |
+| 1  | 60 kDa chaperonin 1                      | 0       | 7       |
+| 4  | DNA-directed RNA polymerase subunit beta | 6       | 3       |
+| 8  | hypothetical protein                     | 0       | 6       |
+
+Bin 11 weren't very active in either of the samples.'
+
+![bin11](https://i.imgur.com/ADfHPY5.png)
+
+Once again a whole clade of bins. The closest clade contained 
