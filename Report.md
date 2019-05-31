@@ -191,13 +191,6 @@ The results from checkM was filtered to only keep bins with <100 Contamination a
 
 Prokka stats for a selection of bins:
 
-contigs: 
-bases: 
-tRNA: 59
-rRNA: 3
-CDS: 4706
-
-
 |        |Bin5    |Bin15  |Bin49|
 |--------|--------|-------|-----|
 |contigs:| 659    |892    |241  |
@@ -207,7 +200,6 @@ CDS: 4706
 |repeat region|   |       |1    |
 |rRNA    |        |3      |     |
 |CDS:    |2846    |4706   |2826 |
-
 
 ## Bin Expression Level and Phyologenetic Placement:
 
