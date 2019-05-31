@@ -251,7 +251,7 @@ Many highly expressed proteins in bin 15 are so far uncategorized. This is not s
 
 
 
-![bin15_phylo](https://imgur.com/2kTWv1V)
+![bin15_phylo](https://i.imgur.com/2kTWv1V.png)
 
 The nearest neighbor of bin 15 is _Nitrosopumilus maritimus_, a archaea capable of surviving in harsh, oligotrophic environments low on DO. CheckM also predicted bin 15 to be an Archaea.
 
