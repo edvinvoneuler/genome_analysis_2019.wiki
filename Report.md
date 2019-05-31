@@ -187,12 +187,33 @@ Table 3.
 
 The results from checkM was filtered to only keep bins with <100 Contamination and >80 Completeness in order to not minimize the bins with contigs from multiple species.
 
+## Annotation
+
+Prokka stats for a selection of bins:
+
+contigs: 
+bases: 
+tRNA: 59
+rRNA: 3
+CDS: 4706
+
+
+|        |Bin5    |Bin15  |Bin49|
+|--------|--------|-------|-----|
+|contigs:| 659    |892    |241  |
+|bases:  | 2999899|3997410|3076118|
+|tmRNA:  | 1      |       ||
+|tRNA:   | 18     |59     |41|
+|repeat region||1|
+|rRNA    |        ||3      |
+|CDS:    |2846    |4706   |2826|
+
 
 ## Bin Expression Level and Phyologenetic Placement:
 
 ### Bin 5:
 
-Bin 5 was found in a clade of exclusively bins from the samples as seen in fig x.
+Bin 5 was found in a clade of exclusively bins from the samples as seen in Figure 4.
 
 ![bin5tree](https://i.imgur.com/sfQMbJ4.png)
 
@@ -358,7 +379,7 @@ Bin 11 weren't very active in either of the samples.'
 
 ![bin11](https://i.imgur.com/ADfHPY5.png)
 
-Once again a whole clade of bins. Closest phylogenetic ID belongs to_Blastopirellula marina_, same as bin 11.
+Once again a whole clade of bins. Closest phylogenetic ID belongs to _Blastopirellula marina_ , same as bin 11.
 
 ### Bin 54
 
@@ -378,8 +399,24 @@ Once again a whole clade of bins. Closest phylogenetic ID belongs to_Blastopirel
 ![bin 54](https://i.imgur.com/O9XDClV.png)
 Taxonomic placement: _Acidimicrobium ferrooxidans_
 
+
+### Bin 26
+
+|    | bin26_gene                          | Oxic    | Hypoxic |
+|----|-------------------------------------|---------|---------|
+| 12 | 30S ribosomal protein S1            | 25      | 120     |
+| 27 | putative L-asparaginase periplasmic | 97      | 83      |
+| 30 | Fimbrial protein                    | 0       | 61      |
+| 9  | 18 kDa heat shock protein           | 0       | 35      |
+| 26 | Multidrug resistance protein MdtA   | 1       | 34      |
+| 15 | hypothetical protein                | 0       | 32      |
+| 1  | Alanine--tRNA ligase                | 0       | 29      |
+| 33 | hypothetical protein                | 0       | 21      |
+| 25 | hypothetical protein                | 0       | 19      |
+| 21 | hypothetical protein                | 0       | 17      |
+
 ## Conclusion
 
-There are clear differences between the oxic and hypoxic zone, and certain pathways such as sulfor oxidizing/reducing seems more common. I think that I was too strict in separating bins, as many bins are in clades of exclusively other bins they should probably be merged to allow for more comprehensive analysis of the expression levels, instead of being very fragmented like now.
+There are clear differences between the oxic and hypoxic zone, and certain pathways such as sulfur oxidizing/reducing seems more common. I think that I was too strict in separating bins, as many bins are in clades of exclusively other bins they should probably be merged to allow for more comprehensive analysis of the expression levels, instead of being very fragmented like now.
 
 In comparison with the article organism using sulfur and a high expression of ion pumps were found in my bins as well as theirs.
