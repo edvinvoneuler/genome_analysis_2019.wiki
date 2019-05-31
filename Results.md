@@ -195,6 +195,18 @@ Prokka stats for a selection of bins:
 |rRNA    |        |3      |     |
 |CDS:    |2846    |4706   |2826 |
 
+## RNA Mapping:
+
+Each RNA samples was mapped to each bin using BWA.
+
+Samtools flagstat for bin 5 - RNA sample SRR4342139 (Hypoxic)
+![bin5flagstat](https://i.imgur.com/WrYzcS2.png)
+
+Samtools flagstat for bin 5 - RNA sample SRR4342137(Oxic)
+![bin5flagstat37](https://i.imgur.com/WclUWR1.png)
+
+We can already see that the Hypoxic sample has a larger amount of RNA mapping to it, indicating higher activity in hypoxic environments.
+
 ## Bin Expression Level and Phyologenetic Placement:
 
 ### Bin 5:
