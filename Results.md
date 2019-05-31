@@ -401,6 +401,10 @@ Taxonomic placement: _Acidimicrobium ferrooxidans_
 | 25 | hypothetical protein                | 0       | 19      |
 | 21 | hypothetical protein                | 0       | 17      |
 
+![bin26](https://i.imgur.com/CaAYhck.png)
+
+The closest taxonomic ID belongs to _Rhodothermus marinus_ , a obligate aerobic bacteria. This is a bit strange, as it would not make sense for this bacteria to be less abundant in the Hypoxic environment. What I guess is possible is that the bins are split up so that the genes for oxic environments could be erroneously assigned to a separate bin. 
+
 ## Conclusion
 
 There are clear differences between the oxic and hypoxic zone, and certain pathways such as sulfur oxidizing/reducing seems more common. I think that I was too strict in separating bins, as many bins are in clades of exclusively other bins they should probably be merged to allow for more comprehensive analysis of the expression levels, instead of being very fragmented like now.
