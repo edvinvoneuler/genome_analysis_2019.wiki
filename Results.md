@@ -406,3 +406,5 @@ Taxonomic placement: _Acidimicrobium ferrooxidans_
 There are clear differences between the oxic and hypoxic zone, and certain pathways such as sulfur oxidizing/reducing seems more common. I think that I was too strict in separating bins, as many bins are in clades of exclusively other bins they should probably be merged to allow for more comprehensive analysis of the expression levels, instead of being very fragmented like now.
 
 In comparison with the article organism using sulfur and a high expression of ion pumps were found in my bins as well as theirs.
+
+If I were to look where to improve I think I would look into some of the options in CheckM to merge or modify bins as well as map the bins to the DNA samples to see where which organism are more abundant, this would be an easy way to gain a lot of biological information.
